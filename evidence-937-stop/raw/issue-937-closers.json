@@ -1,0 +1,1 @@
+{"data":{"repository":{"issue":{"closedByPullRequestsReferences":{"nodes":[{"number":986,"mergedAt":"2026-10-20T08:22:17Z","mergeCommit":{"oid":"f143d518ea9d78a0b4764e68b40dc84b421a96ca"}}]},"timelineItems":{"nodes":[{"createdAt":"2026-10-20T08:22:19Z","actor":{"login":"IridiumMaster"},"closer":{"__typename":"PullRequest","number":986}}]}}}}}
