@@ -1,4 +1,4 @@
-# Stop closeout: Ship Issue928 AppServerStartupLock Drop Unlock With Regression Tests
+# Stop report / issuer disposition request: Ship Issue928 AppServerStartupLock Drop Unlock With Regression Tests
 
 - **Task:** `task_35c36e4b5f60449065cb99f58ea6d65e` · **Date:** 2026-12-02 · **Task record updatedAt (Task Node):** 2026-10-19T22:18:28Z · **Source:** https://github.com/CorbanuCore/CorbanuTerminal/issues/928
 - **Upstream main at capture:** `5c05a8bb80359f57f589a1b9a2b558147a075650` (2026-11-24T07:46:14Z) · raw readbacks in `raw/`, captured 2026-12-02T10:11:17Z
@@ -22,7 +22,10 @@ The exact deliverable — a best-effort unlock in the `AppServerStartupLock` gua
 Upstream tests were not re-run. Ownership and dates come from the GitHub API records in `raw/`; the task contract (accepted on the Task Node) is not reproduced here.
 
 ## Requested issuer disposition
-Close as a source-backed stop (scope absorbed upstream by the PRs above), as the task's stop/decision-packet clause allows. No reward is claimed for the upstream fix.
+This is a request for issuer disposition, not a claim of contract completion. The accepted task contract requires an own PR/patch with executed evidence and contains no stop-report completion alternative; no amendment or hold release has been issued. The source evidence above shows the scope was absorbed upstream, so a new PR would duplicate merged work. Requested: the issuer either (a) amends/releases the task on this evidence, or (b) cancels it. No reward is claimed for the upstream fix.
 
 ## Replay
 `./replay.sh` re-fetches the same GitHub API records (needs `gh` auth) into `replay-out/` for comparison with `raw/`.
+
+
+_Corrected 2026-12-03: removed an earlier assertion that a stop/decision-packet clause permits this closure._
